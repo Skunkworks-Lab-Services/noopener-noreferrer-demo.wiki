@@ -1,0 +1,39 @@
+== Common Implementation Mistakes ==
+
+List and explain common mistakes developers might make when implementing <code>rel="noopener noreferrer"</code>. For example, forgetting to add the attribute to all relevant links or not understanding when it's necessary to use it.
+
+----
+
+=== Common Mistakes ===
+
+1. '''Incomplete Implementation:'''
+* '''Mistake:''' Forgetting to add the <code>rel="noopener noreferrer"</code> attribute to all relevant links.
+* '''Solution:''' Always ensure that both attributes are included in your links when opening new tabs/windows. This combination enhances security and privacy.
+
+<div style="border: 2px solid #0f62fe; padding: 10px; background-color: #f4f4f4; border-radius: 8px; margin-top: 10px;">
+'''Example:''' Check your codebase to verify all external links include <code>rel="noopener noreferrer"</code>.
+</div>
+
+2. '''Misusing <code>rel="noreferrer"</code> Internally:'''
+* '''Mistake:''' Applying <code>rel="noreferrer"</code> to internal links (within your own website).
+* '''Solution:''' Use <code>rel="noreferrer"</code> only for outgoing links. Applying it to internal links can disrupt Google Analytics reports.
+
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+'''Note:''' Keep internal traffic visible in analytics for accurate tracking.
+</div>
+
+3. '''Not Understanding the Purpose:'''
+* '''Mistake:''' Not grasping the purpose of these attributes.
+* '''Solution:''' Remember that <code>rel="noopener"</code> prevents the new page from accessing the original page’s context, while <code>rel="noreferrer"</code> conceals referrer information. Both contribute to security and user trust.
+
+<div style="border: 2px solid #0f62fe; padding: 10px; background-color: #f4f4f4; border-radius: 8px; margin-top: 10px;">
+'''Example:''' Educate your team on the importance and functionality of these attributes.
+</div>
+
+4. '''Ignoring Compatibility:'''
+* '''Mistake:''' Assuming these attributes won’t work across different browsers.
+* '''Solution:''' They are widely supported in modern browsers. [You can safely use <code>rel="noopener noreferrer"</code> without compatibility concerns](https://www.reliablesoft.net/noreferrer-noopener/)[https://www.reliablesoft.net/noreferrer-noopener/][https://blog.templatetoaster.com/noopener-noreferrer/].
+
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+'''Remember:''' Attention to detail ensures a safer browsing experience and better user trust!
+</div>
