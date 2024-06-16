@@ -1,0 +1,80 @@
+= Welcome to the noopener-noreferrer-demo Wiki! =
+This document will guide you through using, editing, and contributing to this repository.
+
+__TOC__
+
+== Getting Started ==
+This section covers the initial setup and installation steps.
+
+=== Cloning the Repository ===
+To clone the repository, use the following command:
+
+<syntaxhighlight lang="bash">
+git clone https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo.git
+cd noopener-noreferrer-demo
+</syntaxhighlight>
+
+== Usage Guide ==
+This section provides a step-by-step guide on how to use the interactive demo.
+
+=== Opening the Demo ===
+# Open '''index.html''' in your favorite browser.
+# Use the interactive textarea to modify and experiment with the code.
+# Click the "Run Code" button to see your changes in action within the embedded iframe.
+
+=== Example Code ===
+Here’s an example of how the code looks:
+
+<syntaxhighlight lang="html">
+<a href="https://www.example.com" target="_blank" rel="noopener noreferrer">Open Example</a>
+</syntaxhighlight>
+
+== Editing the Contents ==
+This section guides you on how to edit the repository contents.
+
+=== Editing HTML, CSS, and JavaScript ===
+# Open the file you wish to edit ('''index.html''', '''style.css''', or '''script.js''').
+# Make your changes.
+# Save the file.
+
+=== Running Locally ===
+To view your changes locally:
+# Open the modified '''index.html''' file in your browser.
+# Ensure your changes are displayed as expected.
+
+== Contributing to the Repository ==
+This section explains how contributors can add value to the project.
+
+=== Forking the Repository ===
+# Go to the repository page: [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo].
+# Click on the "Fork" button to create a copy of the repository in your GitHub account.
+
+=== Making Changes ===
+# Clone your forked repository:
+<syntaxhighlight lang="bash">
+git clone https://github.com/your-username/noopener-noreferrer-demo.git
+cd noopener-noreferrer-demo
+</syntaxhighlight>
+# Create a new branch for your changes:
+<syntaxhighlight lang="bash">
+git checkout -b feature-branch
+</syntaxhighlight>
+# Make your changes and commit them:
+<syntaxhighlight lang="bash">
+git add .
+git commit -m "Description of your changes"
+</syntaxhighlight>
+# Push your changes to your forked repository:
+<syntaxhighlight lang="bash">
+git push origin feature-branch
+</syntaxhighlight>
+# Open a Pull Request
+* Go to the original repository: [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo].
+* Click on "Pull Requests" and then "New Pull Request".
+* Compare changes and create a pull request with a descriptive title and comments.
+
+== License ==
+The project is licensed under the MIT License. See the [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo/blob/main/LICENSE.md LICENSE] file for details.
+
+----
+Feel free to contribute by improving this Wiki as well!
