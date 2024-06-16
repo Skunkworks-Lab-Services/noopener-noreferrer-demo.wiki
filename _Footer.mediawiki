@@ -22,8 +22,3 @@ We welcome contributions to enhance and improve this project. Please read our [h
 == License ==
 This project is licensed under the MIT License. See the [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo/blob/main/LICENSE.md LICENSE] file for details.
 
-----
-
-<div style="text-align: center; padding: 10px; background-color: #f4f4f4; border-radius: 8px;">
-    <small>© 2024 Skunkworks Lab Services. All rights reserved.</small>
-</div>
