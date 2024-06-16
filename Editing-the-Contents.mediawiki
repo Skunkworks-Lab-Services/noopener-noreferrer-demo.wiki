@@ -1,0 +1,19 @@
+== Editing the Contents ==
+
+<div style="border: 2px dashed #0f62fe; padding: 10px; background-color: #ffffff; border-radius: 8px;">
+This section guides you on how to edit the repository contents.
+</div>
+
+=== Editing HTML, CSS, and JavaScript ===
+# Open the file you wish to edit ('''index.html''', '''style.css''', or '''script.js''').
+# Make your changes.
+# Save the file.
+
+=== Running Locally ===
+To view your changes locally:
+# Open the modified '''index.html''' file in your browser.
+# Ensure your changes are displayed as expected.
+
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+'''Note:''' Use modern browsers like Chrome or Firefox for the best experience.
+</div>
