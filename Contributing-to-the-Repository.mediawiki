@@ -1,14 +1,14 @@
 == Contributing to the Repository ==
 
-<div style="border: 2px solid #0f62fe; padding: 10px; background-color: #f4f4f4; border-radius: 8px;">
-This section explains how contributors can add value to the project.
+<div style="border: 2px solid #0f62fe; padding: 10px; background-color: #f4f4f4; border-radius: 8px; margin-bottom: 15px;">
+<span style="font-weight: bold; color: #0f62fe;">This section explains how contributors can add value to the project.</span>
 </div>
 
 === Forking the Repository ===
 # Go to the repository page: [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo].
 # Click on the "Fork" button to create a copy of the repository in your GitHub account.
 
-<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 15px; margin-bottom: 15px;">
 '''Tip:''' Make sure to keep your forked repository up to date with the original repository.
 </div>
 
@@ -18,24 +18,28 @@ This section explains how contributors can add value to the project.
 git clone https://github.com/your-username/noopener-noreferrer-demo.git
 cd noopener-noreferrer-demo
 </syntaxhighlight>
+
 # Create a new branch for your changes:
 <syntaxhighlight lang="bash">
 git checkout -b feature-branch
 </syntaxhighlight>
+
 # Make your changes and commit them:
 <syntaxhighlight lang="bash">
 git add .
 git commit -m "Description of your changes"
 </syntaxhighlight>
+
 # Push your changes to your forked repository:
 <syntaxhighlight lang="bash">
 git push origin feature-branch
 </syntaxhighlight>
+
 # Open a Pull Request
 * Go to the original repository: [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo].
 * Click on "Pull Requests" and then "New Pull Request".
 * Compare changes and create a pull request with a descriptive title and comments.
 
-<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 15px;">
 '''Note:''' Follow the repository's contribution guidelines.
 </div>
