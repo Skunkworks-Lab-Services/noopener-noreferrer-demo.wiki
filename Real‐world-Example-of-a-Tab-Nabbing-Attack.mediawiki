@@ -1,0 +1,60 @@
+== Real-world Example of a Tab Nabbing Attack ==
+
+Share a real-world example or case study of a tab nabbing attack to illustrate the importance of <code>rel="noopener noreferrer"</code>. Explain how the attack was carried out, its impact, and how it could have been prevented with the correct use of this attribute.
+
+----
+
+== Tabnabbing Attack Example ==
+
+Imagine Sarah, a user, is browsing her favorite social media platform. She opens a link to an interesting article in a new tab. While reading the article, she gets distracted and switches to another tab. Meanwhile, the malicious website she opened earlier quietly changes its content to mimic a login page for the social media platform. Sarah, thinking it’s a legitimate login page, enters her credentials. [Unfortunately, her login information is now in the hands of the attacker](https://www.freecodecamp.org/news/what-is-tabnabbing/)[https://www.freecodecamp.org/news/what-is-tabnabbing/].
+
+<div style="border: 2px solid #0f62fe; padding: 10px; background-color: #f4f4f4; border-radius: 8px; margin-top: 10px;">
+'''Example:''' Sarah’s credentials are stolen due to the malicious tab nabbing attack.
+</div>
+
+=== How the Attack Works ===
+
+Tabnabbing attacks exploit a vulnerability in the same-origin policy, which isolates different websites from each other. Here are the common ways this attack can occur:
+
+# '''Malicious Page Opening a Window:'''
+## The attacker’s website opens a new window or tab via <code>window.open</code>.
+## After some time, the attacker redirects the opened window to their malicious page.
+## For example:
+<syntaxhighlight lang="javascript">
+var windowHandle = window.open('https://goodsite.example');
+// ...
+windowHandle.location.replace('https://hacked.example');
+</syntaxhighlight>
+
+# '''Good Site Opening a Window:'''
+## Your website opens a new window or tab via <code>window.open</code>.
+## The malicious website can then get a handle to your website’s window using <code>window.opener</code>.
+## For example:
+<syntaxhighlight lang="javascript">
+window.open('https://evil.example');
+// ...
+window.opener.location.replace('https://hacked.example');
+</syntaxhighlight>
+
+# '''Links with <code>target="_blank"</code>:'''
+## If you link to a malicious website with <code>target="_blank"</code>, it opens in a new tab/window.
+## The linked website can refer to the previous window via <code>window.opener</code>.
+## For example:
+<syntaxhighlight lang="html">
+<a href="https://hacked.example" target="_blank">Click here</a>
+</syntaxhighlight>
+
+# '''Frames (e.g., Advertisements):'''
+## If your website loads another website in an iframe (e.g., advertisements), the malicious website in the frame can get a handle to the parent window using <code>window.parent</code>.
+## For example:
+<syntaxhighlight lang="html">
+<iframe src="https://malicious-ad.example"></iframe>
+</syntaxhighlight>
+
+=== Prevention Measures ===
+
+To prevent tabnabbing attacks, use the <code>rel="noopener noreferrer"</code> attribute when opening links in new tabs/windows. This attribute ensures that the new window/tab cannot access the original window, protecting users from potential phishing attempts. [Always follow this best practice to enhance security and safeguard your users’ information](https://www.appsecmonkey.com/blog/tabnabbing)[https://www.appsecmonkey.com/blog/tabnabbing].
+
+<div style="padding: 10px; background-color: #0f62fe; color: white; border-radius: 8px; margin-top: 10px;">
+'''Remember:''' A little precaution can go a long way in protecting users from such attacks! 😊
+</div>
