@@ -1,0 +1,29 @@
+= Footer =
+
+----
+
+== Contact Information ==
+If you have any questions or need further assistance, please feel free to contact us.
+
+* Email: [mailto:support@skunkworks.africa support@skunkworks.africa]
+* Phone: +27 83 380 7950
+* Website: [https://www.skunkworks.africa Skunkworks Africa]
+
+== Social Media ==
+Stay connected with us through our social media channels.
+
+* [https://www.linkedin.com/company/skunkworksza/ LinkedIn]
+* [https://twitter.com/skunkworksza Twitter]
+* [https://www.facebook.com/skunkworksza/ Facebook]
+
+== Contribution Guidelines ==
+We welcome contributions to enhance and improve this project. Please read our [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo/blob/main/CONTRIBUTING.md Contribution Guidelines] before submitting any changes.
+
+== License ==
+This project is licensed under the MIT License. See the [https://github.com/Skunkworks-Lab-Services/noopener-noreferrer-demo/blob/main/LICENSE.md LICENSE] file for details.
+
+----
+
+<div style="text-align: center; padding: 10px; background-color: #f4f4f4; border-radius: 8px;">
+    <small>© 2024 Skunkworks Lab Services. All rights reserved.</small>
+</div>
